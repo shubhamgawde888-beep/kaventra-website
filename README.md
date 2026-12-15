@@ -1,7 +1,5 @@
-# Kaventra website prototype
+# Kaventra website
 
-Prototype home page for Kaventra, "Every service. One partner." A Mumbai multi-service partner for homes, housing societies and businesses.
+Live at https://www.kaventra.in. "Every service. One partner." for homes, housing societies and businesses in Mumbai.
 
-Plain static site (no build step). Deploys on Vercel or GitHub Pages as-is.
-
-Phone, WhatsApp, email, prices and reviews are placeholders. Photos are free Unsplash images.
+Plain static site (no build step), hosted on Vercel; every push to `main` goes live. Photos are free Unsplash images.
