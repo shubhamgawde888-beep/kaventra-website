@@ -321,7 +321,7 @@ footer .base{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.1);padding-
   <symbol id="i-wa" viewBox="0 0 32 32"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.7a10.7 10.7 0 0 1-5.5-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.7 10.7 0 1 1 16 26.7zm5.9-8c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.8 8.8 0 0 1-4.4-3.8c-.3-.6.3-.5 1-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8 1 3.9.8a3.3 3.3 0 0 0 2.1-1.5 2.7 2.7 0 0 0 .2-1.5c-.1-.2-.3-.3-.7-.4z"/></symbol>
 </svg>
 
-<div class="proto">Website prototype. Phone, WhatsApp, email and reviews are placeholders.</div>
+<div class="proto">Website prototype. Email and reviews are placeholders.</div>
 
 <header>
   <div class="wrap">
@@ -401,7 +401,7 @@ footer .base{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.1);padding-
       </div>
       <div class="preview"><div class="lbl">Your WhatsApp message</div><p class="msg me" id="b-msg"></p></div>
       <a class="btn wa" id="b-send" href="#" style="width:100%"><svg viewBox="0 0 32 32" style="fill:currentColor"><use href="#i-wa"/></svg>Send on WhatsApp</a>
-      <p class="small">Prototype: this opens WhatsApp with a placeholder number.</p>
+      <p class="small">This opens WhatsApp with your message ready to send.</p>
     </form>
   </div>
 </section>
@@ -595,12 +595,12 @@ footer .base{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.1);padding-
       <h2>Book your first service today</h2>
       <p class="lead">Save our number now. Call or WhatsApp any time. Office or society? Ask us about a contract.</p>
       <div class="cards">
-        <a class="cc" href="#contact"><svg class="ic"><use href="#i-phone"/></svg><div><small>Call us</small><b>+91 00000 00000</b></div></a>
-        <a class="cc" href="#book"><svg class="ic"><use href="#i-chat"/></svg><div><small>WhatsApp us</small><b>+91 00000 00000</b></div></a>
+        <a class="cc" href="tel:+918097246609"><svg class="ic"><use href="#i-phone"/></svg><div><small>Call us</small><b>+91 80972 46609</b></div></a>
+        <a class="cc" href="https://wa.me/918097246609"><svg class="ic"><use href="#i-chat"/></svg><div><small>WhatsApp us</small><b>+91 80972 46609</b></div></a>
         <a class="cc" href="#contact"><svg class="ic"><use href="#i-mail"/></svg><div><small>Email</small><b>hello@kaventra.example</b></div></a>
         <div class="cc"><svg class="ic"><use href="#i-pin"/></svg><div><small>Service area</small><b>All of Mumbai</b></div></div>
       </div>
-      <p class="small" style="color:#8E959C">Placeholder contact details. Real numbers to be added.</p>
+      <p class="small" style="color:#8E959C">Email address is a placeholder.</p>
     </div>
     <form class="form" id="cform" novalidate>
       <h3>Ask for a call back</h3>
@@ -622,7 +622,7 @@ footer .base{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.1);padding-
     <div><img src="img/logo-dark.svg" alt="Kaventra"><p>One partner for every repair and service. For homes, housing societies and businesses in Mumbai.</p></div>
     <div><h4>Services</h4><ul><li><a href="#services">AC and appliances</a></li><li><a href="#services">Electrical</a></li><li><a href="#services">Plumbing</a></li><li><a href="#services">Cleaning</a></li><li><a href="#services">Repairs</a></li><li><a href="#services">Building care</a></li></ul></div>
     <div><h4>Company</h4><ul><li><a href="#how">How it works</a></li><li><a href="#promise">Our promise</a></li><li><a href="#plans">Plans</a></li><li><a href="#faq">FAQ</a></li></ul></div>
-    <div><h4>Contact</h4><ul><li>+91 00000 00000</li><li>hello@kaventra.example</li><li>Mumbai, Maharashtra</li></ul></div>
+    <div><h4>Contact</h4><ul><li>+91 80972 46609</li><li>hello@kaventra.example</li><li>Mumbai, Maharashtra</li></ul></div>
     <div class="base"><span>© 2026 Kaventra. Prototype website.</span><span id="credits">Photos: Unsplash (free licence).</span></div>
   </div>
 </footer>
@@ -652,7 +652,7 @@ const draw=()=>{
   const name=nm.value.trim(),area=ar.value.trim();
   const m=`Hi Kaventra${name?', I am '+name:''}.\nI need help with: ${pick.s}.\nWhen: ${pick.w}.${area?'\nArea: '+area+'.':''}\nPlease tell me the price and time.`;
   out.textContent=m;
-  send.href='https://wa.me/910000000000?text='+encodeURIComponent(m);
+  send.href='https://wa.me/918097246609?text='+encodeURIComponent(m);
 };
 document.getElementById('bookform').addEventListener('click',e=>{
   const b=e.target.closest('.opt');if(!b)return;
